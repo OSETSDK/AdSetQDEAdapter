@@ -22,6 +22,6 @@ Pod::Spec.new do |s|
 
   s.swift_version = '5.0'
 
-  s.dependency 'OSETCoreSDK','>=6.6.3.1'
+  s.dependency 'OSETCoreSDK'
   s.dependency 'AdSetQDEAdSDK'
 end
